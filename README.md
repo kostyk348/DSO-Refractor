@@ -7,7 +7,7 @@
 ### OpenGL terrain + static objects renderer for Battlefield 1942 (Demo — Tobruk/Tunisia).
 
 [![Release](https://img.shields.io/github/v/release/kostyk348/DSO-Refractor?sort=semver&color=blue)](https://github.com/kostyk348/DSO-Refractor/releases)
-[![License](https://img.shields.io/badge/license-Apache-2.0-green)](https://github.com/kostyk348/DSO-Refractor/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/license-Apache--2.0-green)](https://github.com/kostyk348/DSO-Refractor/blob/main/LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/kostyk348/DSO-Refractor?branch=main)](https://github.com/kostyk348/DSO-Refractor/commits/main)
 
 </div>
